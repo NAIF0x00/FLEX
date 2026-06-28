@@ -11,6 +11,16 @@ FLEX (Flipboard Explorer) is a set of in-app debugging and exploration tools for
 <img alt="Demo" width=36% height=36% src=https://user-images.githubusercontent.com/8371943/70185687-e842c800-16af-11ea-8ef9-9e071380a462.gif>
 
 
+## 🤖 Agent Bridge (this fork)
+
+This fork adds the **[FLEX Agent Bridge](AGENT_BRIDGE.md)**: an in-app HTTP/JSON
+server plus a host-side MCP server so an **AI agent can query FLEX** (view
+hierarchy, network log, `NSUserDefaults`, live objects, files, SQLite) instead
+of a human driving the GUI. Start it with
+`[FLEXManager.sharedManager startAgentServer];` and point the
+[MCP server](mcp/README.md) at it. See **[AGENT_BRIDGE.md](AGENT_BRIDGE.md)**.
+
+
 ## Give Yourself Debugging Superpowers
 - Inspect and modify views in the hierarchy.
 - See the properties and ivars on any object.

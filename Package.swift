@@ -69,6 +69,7 @@ extension Array where Element == CSetting {
     static var headerSearchPaths: [Element] {
         [
             .headerSearchPath("Classes"),
+            .headerSearchPath("AgentBridge"),
             .headerSearchPath("Core"),
             .headerSearchPath("Core/Controllers"),
             .headerSearchPath("Core/Views"),
